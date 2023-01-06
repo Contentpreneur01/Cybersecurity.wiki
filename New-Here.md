@@ -1,3 +1,12 @@
+# Table of content
+1. [Welcome to my first Github wiki page](#Welcome-to-my-first-Github-wiki-page)
+2. [Trying out the headings](#trying-out-the-headings)
+3. [Creating a table](#Creating-a-table)
+4. [How to Upload a File/Image](#how-to-upload-a-fileimage)
+5. [How to create a Mail Link](#How-to-create-a-Mail-Link)
+6. [How to create a Table of Content](#How-to-create-a-Table-of-Content)
+
+
 # Welcome to my first Github wiki page
 This is an exercise following an online class I am taking on Udemy.
 
@@ -44,3 +53,14 @@ Good to go! I am not sure what the problem is but I always have to copy it becau
 
 Great! Got it right all along.
 
+## How to upload a file/image
+Let's see
+![](https://github.com/Contentpreneur01/Cybersecurity/blob/a6d860832449a194acb28481dc9667eae92dfeec/Screenshot%202023-01-06%20at%2014.22.49.png)
+
+Wow! Love it!
+
+## How to create a Mail Link
+Please reach out to me here: [michealtremendous@gmail.com](mailto:michealtremendous@gmail.com). Thank you!
+
+## How to create a Table of Content
+Revert to the top to see.

@@ -63,4 +63,11 @@ Wow! Love it!
 Please reach out to me here: [michealtremendous@gmail.com](mailto:michealtremendous@gmail.com). Thank you!
 
 ## How to create a Table of Content
-Revert to the top to see.
+Revert to the top to see. Great!
+
+## How to Create a Link to a Youtube Video
+<div align="left">
+    <a href="https://www.youtube.com/watch?v=E34REPgVpXk">
+     <img src="https://img.youtube.com/vi/E34REPgVpXk/0.jpg" style="width:100%;">
+    </a>
+   </div>  

@@ -67,8 +67,8 @@ Revert to the top to see. Great!
 
 ## How to Create a Link to a Youtube Video
 <div align="left">
-    <a href="https://www.youtube.com/watch?v=E34REPgVpXk">
-     <img src="https://img.youtube.com/vi/E34REPgVpXk/0.jpg" style="width:100%;">
+    <a href="https://www.youtube.com/watch?v=xvKoM4O52C0">
+     <img src="https://img.youtube.com/vi/xvKoM4O52C0/0.jpg" style="width:100%;">
     </a>
    </div>
 
